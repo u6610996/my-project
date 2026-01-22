@@ -1,1 +1,1 @@
-print('Hello from Updated Pipeline!')
+print('Hello from GitHub!')
